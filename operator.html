@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    
+
+    <link rel="stylesheet" href="clac.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Calculator</h1>
+
+        <input type="number" id="number1" placeholder="Enter First Number">
+        <input type="number" id="number2" placeholder="Enter Second Number">
+
+        
+
+        <button onclick="calculate('+')">+</button>
+        <button onclick="calculate('-')">-</button>
+        <button onclick="calculate('*')">*</button>
+        <button onclick="calculate('/')">/</button>
+        <button onclick="clearFields()">Clear</button>
+
+        <h2 id="result">Result - <span id="output"></span> </h2>
+    </div>
+    <script src="add.js"></script>
+</body>
+</html>
